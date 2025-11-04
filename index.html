@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>그린하모니 재단 | GreenHarmony Foundation</title>
+  <style>
+    /* 폰트 & 기본 스타일 */
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Noto+Sans+KR:wght@400;700&display=swap');
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    body {
+      font-family: 'Noto Sans KR', sans-serif;
+      color: #333;
+      background-color: #f9fdf9;
+      overflow-x: hidden;
+    }
+    header {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%;
+      background: rgba(255, 255, 255, 0.9);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 50px;
+      z-index: 1000;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+    header h1 {
+      font-size: 1.4rem;
+      color: #2e7d32;
+      font-family: 'Poppins', sans-serif;
+      font-weight: 600;
+    }
+    nav a {
+      margin-left: 20px;
+      text-decoration: none;
+      color: #2e7d32;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #66bb6a;
+    }
+
+    section {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 0 10%;
+      transition: all 0.5s ease-in-out;
+    }
+    section h2 {
+      font-size: 2.5rem;
+      color: #2e7d32;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+    section p {
+      max-width: 700px;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+
+    /* 섹션별 배경 */
+    #intro { background: linear-gradient(to bottom right, #e8f5e9, #ffffff); }
+    #activity { background: linear-gradient(to bottom right, #f1f8e9, #e0f7fa); }
+    #campaign { background: linear-gradient(to bottom right, #e8f5e9, #fce4ec); }
+    #news { background: linear-gradient(to bottom right, #f9fbe7, #e0f2f1); }
+    #contact { background: linear-gradient(to bottom right, #f1f8e9, #fffde7); }
+
+    /* 버튼 */
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 30px;
+      background-color: #2e7d32;
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+    .btn:hover {
+      background-color: #66bb6a;
+      transform: translateY(-3px);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #2e7d32;
+      color: white;
+      font-size: 0.9rem;
+    }
+
+    /* 스크롤 애니메이션 */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+    .fade-in.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      section h2 { font-size: 2rem; }
+      section p { font-size: 1rem; }
+      header { flex-direction: column; padding: 10px 20px; }
+      nav a { margin: 10px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌿 GreenHarmony</h1>
+    <nav>
+      <a href="#intro">소개</a>
+      <a href="#activity">핵심활동</a>
+      <a href="#campaign">캠페인 참여</a>
+      <a href="#news">뉴스/스토리</a>
+      <a href="#contact">후원/문의</a>
+    </nav>
+  </header>
+
+  <section id="intro" class="fade-in">
+    <h2>그린하모니 재단</h2>
+    <p>그린하모니는 도시 속 생태계의 조화를 꿈꾸는 고등학생들의 환경 재단입니다.  
+      우리는 인간과 자연이 함께 살아가는 세상을 만들기 위해 행동합니다.</p>
+  </section>
+
+  <section id="activity" class="fade-in">
+    <h2>핵심활동</h2>
+    <p>그린하모니는 도시 생태계 복원 프로젝트를 중심으로,  
+      벌, 새, 식물의 서식지를 되살리는 다양한 활동을 진행합니다.  
+      작은 생명 하나하나가 모여 큰 생태의 하모니를 만들어냅니다.</p>
+  </section>
+
+  <section id="campaign" class="fade-in">
+    <h2>캠페인 참여</h2>
+    <p>청소년이 주도하는 ‘Save the Bees’ 캠페인에 참여하세요!  
+      학교와 지역사회에서 함께 꽃을 심고, 도시 속 생명 공간을 늘려갑니다.</p>
+    <a href="#" class="btn">캠페인 참여하기</a>
+  </section>
+
+  <section id="news" class="fade-in">
+    <h2>뉴스 / 스토리</h2>
+    <p>우리가 만들어낸 변화를 공유합니다.  
+      환경 교육, 정화활동, 자연과의 만남 —  
+      청소년의 손으로 만들어가는 따뜻한 변화의 기록을 전합니다.</p>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>후원 및 문의</h2>
+    <p>함께할 수 있는 방법은 다양합니다.  
+      후원, 봉사, 협력 문의는 언제든 환영합니다.</p>
+    <a href="mailto:greenharmony@school.kr" class="btn">이메일로 문의하기</a>
+  </section>
+
+  <footer>
+    © 2025 GreenHarmony Foundation.  
+    이 홈페이지의 지적소유권은 <strong>충렬여고 1학년 1반</strong>에게 있습니다.
+  </footer>
+
+  <script>
+    // 스크롤 시 fade-in 애니메이션
+    const fadeEls = document.querySelectorAll('.fade-in');
+    const onScroll = () => {
+      fadeEls.forEach(el => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top < window.innerHeight * 0.8) {
+          el.classList.add('active');
+        }
+      });
+    };
+    window.addEventListener('scroll', onScroll);
+    onScroll();
+  </script>
+
+</body>
+</html>
